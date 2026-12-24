@@ -2,3 +2,64 @@
 @media(max-width:900px){.section-pad{padding:95px 7%}.main-nav{gap:20px}.hero-copy{margin-left:9%}.property-grid{grid-template-columns:repeat(2,1fr)}.property-image{height:290px}.contact{gap:7%}.contact h2{font-size:60px}.manifesto-content{margin-left:9%}}
 @media(max-width:650px){.site-header{height:72px;padding:0 6%}.main-nav{display:none;position:absolute;top:72px;left:0;right:0;background:#14221c;padding:25px;flex-direction:column;gap:22px}.main-nav.open{display:flex}.header-actions{gap:12px}.header-cta{display:none}.menu-toggle{display:block}.hero{min-height:720px;height:92vh}.hero-copy{margin:20px 7% 0}.hero h1{font-size:76px}.hero-side-note,.hero-image-label{display:none}.hero-bottom{left:7%;right:7%;bottom:25px}.hero-progress{width:65px}.intro-grid,.contact{grid-template-columns:1fr;gap:35px}.intro h2,.section-heading h2{font-size:58px}.stats-row{grid-template-columns:repeat(2,1fr);gap:25px;margin-top:65px}.stats-note{text-align:left}.section-heading{display:block}.heading-note{margin-top:25px}.filter-bar{align-items:flex-start;gap:20px;flex-direction:column;margin-top:40px}.filter-tabs{width:100%;gap:17px;overflow-x:auto}.filter{white-space:nowrap}.search-box{width:100%}.search-box input{width:100%}.property-grid{grid-template-columns:1fr;gap:42px}.property-image{height:330px}.view-btn{transform:translateY(0)}.collection-foot{align-items:flex-start;gap:20px;flex-direction:column}.manifesto{min-height:650px}.manifesto-image{inset:0;background:linear-gradient(90deg,rgba(18,34,26,.9),rgba(18,34,26,.45)),url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85') center/cover}.manifesto-content{margin:0 7%;padding:90px 0}.manifesto h2{font-size:65px}.journal-grid{grid-template-columns:1fr;gap:42px}.journal-card img{height:250px}.contact h2{font-size:66px}.contact-detail{margin-top:45px}.contact-form{padding-top:15px}footer{gap:25px;align-items:flex-start;flex-direction:column}.modal-panel{grid-template-columns:1fr}.modal-image{min-height:240px}.modal-info{padding:35px 25px}.modal-info h2{font-size:34px}.modal{padding:12px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* VELORA Obsidian Gold theme — premium charcoal, black and champagne gold */
+:root{--ink:#F0EDE6;--paper:#0B0B0D;--cream:#141417;--green:#C6A15B;--muted:#A5A19A;--line:rgba(198,161,91,.24)}
+body{background:var(--paper);color:var(--ink);color-scheme:dark}
+body.dark{--ink:#F5F1E9;--paper:#070708;--cream:#101012;--green:#D5B675;--muted:#AAA59C;--line:rgba(213,182,117,.3)}
+.site-header{background:rgba(9,9,11,.28);border-bottom-color:rgba(198,161,91,.25)}
+.brand-icon{border-color:rgba(198,161,91,.75);color:#D5B675}
+.icon-btn,.menu-toggle{color:#D5B675}
+.header-cta{border-bottom-color:#C6A15B}
+.hero{background:#09090B}
+.hero-backdrop{background:linear-gradient(90deg,rgba(5,5,7,.91) 0%,rgba(7,7,9,.65) 43%,rgba(7,7,9,.12) 100%),linear-gradient(0deg,rgba(5,5,7,.48),transparent 45%),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2200&q=90') center/cover}
+.eyebrow span,.hero h1 em,.intro h2 em,.section-heading h2 em,.manifesto h2 em,.contact h2 em{color:#D2AD69}
+.btn-light{background:#C6A15B;color:#111013}
+.btn-light:hover{background:#D8B978}
+.hero-progress i{background:#C6A15B}
+.hero-image-label>span{color:#D5B675}
+.intro,.journal{background:var(--paper)}
+.homes{background:var(--cream)}
+.intro h2 em,.section-heading h2 em{color:#D0AA64}
+.stats-note{color:#D0AA64}
+.filter.active{color:var(--ink);border-bottom-color:#C6A15B}
+.search-box:focus-within{border-bottom-color:#C6A15B}
+.property-image{background:#202024}
+.tag{background:rgba(12,12,15,.88);color:#E5C98F;border:1px solid rgba(198,161,91,.5)}
+.save-btn{background:rgba(12,12,15,.88);color:#E5C98F;border:1px solid rgba(198,161,91,.4)}
+.save-btn.saved{background:#C6A15B;color:#111013}
+.view-btn{background:rgba(10,10,12,.94);color:#F5F1E9;border-top:1px solid rgba(198,161,91,.55)}
+.manifesto{background:#101012;color:#F0EDE6}
+.manifesto-image{background:linear-gradient(90deg,#101012 0%,rgba(16,16,18,.5) 42%,rgba(16,16,18,.12)),url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1600&q=85') center/cover}
+.manifesto-content .section-kicker{color:#D5B675}
+.manifesto-content>p{color:#C4BFB5}
+.manifesto-index{color:#D0C6B4}
+.journal-card img{filter:saturate(.65) brightness(.78)}
+.journal-card:hover img{filter:saturate(.9) brightness(.95)}
+.contact{background:#141416;color:#F0EDE6;border-top:1px solid rgba(198,161,91,.28);border-bottom:1px solid rgba(198,161,91,.28)}
+.contact h2 em{color:#D0AA64}
+.contact-left>p{color:#AAA49A}
+.contact-detail span{color:#C6A15B}
+.contact-detail a{border-bottom-color:rgba(198,161,91,.65)}
+.contact-form label{color:#E2DDD3}
+.contact-form input,.contact-form select,.contact-form textarea{border-bottom-color:rgba(198,161,91,.38);color:#F0EDE6;color-scheme:dark}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-bottom-color:#D5B675}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#817B72}
+.btn-dark{background:#C6A15B;color:#111013}
+.btn-dark:hover{background:#D8B978}
+.form-note{color:#918A80}
+footer{background:#070708;color:#F0EDE6;border-top:1px solid rgba(198,161,91,.3)}
+footer>span,footer>a:last-child{color:#BEB5A6}
+.modal-panel{background:#141417;color:#F0EDE6;border:1px solid rgba(198,161,91,.35)}
+.modal-close{background:#C6A15B;color:#111013}
+.modal-info .section-kicker{color:#C6A15B}
+.modal-info>p{color:#AAA49A}
+.modal-facts{border-color:var(--line)}
+.preloader{background:#08080A;color:#F0EDE6}
+.preloader-mark span{color:#C6A15B}
+.load-line{background:#51432B}
+.load-line i{background:#C6A15B}
+.cursor-glow{background:radial-gradient(circle,rgba(198,161,91,.13),transparent 68%)}
+.main-nav a:hover,.header-cta:hover,.text-link:hover,.underlined-link:hover{color:#D5B675;opacity:1}
+.underlined-link{border-bottom-color:rgba(198,161,91,.65)}
+@media(max-width:650px){.main-nav{background:#0B0B0D;border-bottom:1px solid rgba(198,161,91,.3)}.manifesto-image{background:linear-gradient(90deg,rgba(10,10,12,.94),rgba(10,10,12,.58)),url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85') center/cover}}

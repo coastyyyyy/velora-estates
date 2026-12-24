@@ -32,3 +32,7 @@ A responsive, animated real-estate discovery website built with **HTML, CSS and 
 - The contact form demonstrates client-side interaction only; it does not send or store enquiries.
 - Images are loaded from Unsplash over the internet, so an internet connection is required for them to appear.
 - Replace the sample listings, email address and copy with your own content before presenting it as a real business.
+
+
+## Visual theme
+The current design uses the **Obsidian Gold** palette: deep black and graphite surfaces with champagne-gold accents. The theme toggle switches between two dark charcoal variations while preserving readable contrast.
